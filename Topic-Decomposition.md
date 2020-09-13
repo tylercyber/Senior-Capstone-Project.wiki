@@ -1,1 +1,2 @@
-![image](https://app.mindmup.com/map/_free/2020/09/18537780f61911eaa95f8d7a768a8d52)
+![mindmup](https://user-images.githubusercontent.com/48065909/93031424-a9f01700-f5f8-11ea-8cb8-ece9d4e64dd1.PNG)
+
