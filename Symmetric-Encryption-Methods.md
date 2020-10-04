@@ -1,4 +1,4 @@
-[Symmetric Encryption Methods](https://github.com/tylercyber/Senior-Capstone-Project/wiki/Symmetric-Encryption-Methods)AES: (Advanced Encryption Standard)
+AES: (Advanced Encryption Standard)
 
 Based upon a subset of Rjindael’s block cipher
 Incoroporates a substitutio-permutation network (A series of mathematical equations utilized to generate AES ciphers)
