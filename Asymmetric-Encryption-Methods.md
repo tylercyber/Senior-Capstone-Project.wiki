@@ -4,12 +4,12 @@
 * Is a relatively slow algorithm compared to other methods of encryption, due to this fact it is less commonly used to encrypt/decrypt user data.
 * Wide variety of attacks that can be used by malicious actors in order to bypass RSA encryption; Padding schemes, Timing attacks, side-channel attacks etc.
 
-DSA:
+# DSA:
 * Based upon modular exponentiation, is a variant of both the Schnoor and ElGamal schemes.
 * Its possible to create a malicious version of DSA where parameters of the algorithm are altered in a way to subliminally leak information.
 * DSA is particular sensitive to the parameters utilized in the algorithm itself, if any of these parameters are violated than the entire private key can be leaked to a malicious actor.
 
-TLS: (Transport Layer Security)
+# TLS: (Transport Layer Security)
 * TLS is a cryptographic protocol which is based from SSL
 * Is a hybrid of both asymmetric and symmetric encryption methods
 * Initial data transmitted in the encrypted conversation is encrypted using symmetric cryptography, however the identity of the communicating individuals is authenticated via public-key cryptography (asymmetric encryption).
@@ -17,7 +17,7 @@ TLS: (Transport Layer Security)
 * Offers protection against a potential downgrade of the protocol to a less secure version
 * Is vulnerable to specific attacks, such as; renegotiation attacks, downgrade attacks, BEAST attacks etc.
 
-ElGamal:
+# ElGamal:
 * Based upon the Diffie Hellman key exchange.
 * The efficiency of the ElGamal depends solely on the properties of the cyclic group or padding schemes utilized.
 * El Gamal also has probabilistic encryption, which essentially means that any single plaintext can be encrypted by using multiple ciphertexts.
