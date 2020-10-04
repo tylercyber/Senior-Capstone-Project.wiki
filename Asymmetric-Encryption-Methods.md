@@ -1,4 +1,4 @@
-[Test](https://github.com/tylercyber/Senior-Capstone-Project/wiki/Asymmetric-Encryption-Methods/)RSA:
+RSA:
 One of the first public key cryptosystems
 Within RSA the asymmetry is based on the practical difficulty of factoring the product of two large prime numbers.
 Is a relatively slow algorithm compared to other methods of encryption, due to this fact it is less commonly used to encrypt/decrypt user data.
