@@ -3,3 +3,4 @@ In this project, the goal is for me to create a comprehensive analysis of both s
 
 * [Analysis of Asymmetric Encryption Methods](https://github.com/tylercyber/Senior-Capstone-Project/wiki/Asymmetric-Encryption-Methods/)
 * [Symmetric Encryption Methods](https://github.com/tylercyber/Senior-Capstone-Project/wiki/Symmetric-Encryption-Methods)
+* [Comparative analysis of asymmetric and symmetric encryption](https://github.com/tylercyber/Senior-Capstone-Project/wiki/Comparative-Analysis-on-asymmetric-and-symmetric-methods)
