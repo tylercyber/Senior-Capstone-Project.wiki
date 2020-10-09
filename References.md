@@ -8,8 +8,7 @@
 | |
 | [3](references#3) | [ "IBM Knowledge Center" ,] (www.ibm.com/support/knowledgecenter/SSLTBW_2.1.0/com.ibm.zos.v2r1.csfb400/apint.htm.). 
 | |
-[4](references#4) | [ Prabhakar, Arati. "DIGITAL SIGNATURE STANDARD (DSS).” FIPS 186 - (DSS), Digital Signature Standard, 19 May 1994,] (web.archive.org/web/20131213131144/www.itl.nist.gov/fipspubs/fip186.htm.
-).
+[4](references#4) | [ Prabhakar, Arati. "DIGITAL SIGNATURE STANDARD (DSS).” FIPS 186 - (DSS), Digital Signature Standard, 19 May 1994,] (web.archive.org/web/20131213131144/www.itl.nist.gov/fipspubs/fip186.htm.).
 | |
 [5](references#5) | [ Ireland, David. "RSA Algorithm" DI Management ,] (www.di-mgt.com.au/rsa_alg.html).
 | |
