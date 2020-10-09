@@ -2,12 +2,17 @@
 
 | | Citation |
 | -- | -- |
-| [1](references#1) | [Miszczak, J. "Models of Quantum Computation and Quantum Programming Languages." Polska Akademia Nauk.Bulletin of the Polish Academy of Sciences, vol. 59, no. 3, 2011, pp. 305. ProQuest,] (https://cobalt.champlain.edu/login?url=https://www-proquest-com.cobalt.champlain.edu/docview/1321416990?accountid=40345, doi:http://dx.doi.org.cobalt.champlain.edu/10.2478/v10175-011-0039-5).
-|  | This gives the reader some actual models of quantum computation alongside quantum programming languages |
-| [2](references#2) | [Singh, Avanish K., Ashutosh K. Rao, and Amit K. Pathak. "Encryption Techniques as Security Tools: A Technical Review." International Journal of Advanced Research in Computer Science, vol. 3, no. 7, 2012. ProQuest,] (https://cobalt.champlain.edu/login?url=https://www-proquest-com.cobalt.champlain.edu/docview/1775327856?accountid=40345).
-| | Takes a look at specific encryption techniques and gives an in depth review of each method  |
-| [3](references#3) | [Popov, N. N., and V. I. Tsurkov. "Computations on Quantum Computers Based on Non-Classic Probability Theory." Journal of Computer & Systems Sciences International, vol. 53, no. 6, 2014, pp. 839-853. ProQuest,] (https://cobalt.champlain.edu/login?url=https://www-proquest-com.cobalt.champlain.edu/docview/1629577633?accountid=40345, doi:http://dx.doi.org.cobalt.champlain.edu/10.1134/S1064230714060100). 
-| | Gives a more indepth look into quantum theory itself alongside its applications to computation |
-| [4](references#4) | 
-| |
-
+| [1](references#1) | [Bogdanov, Andrey, et al. "Biclique Cryptanalysis of the Full AES" K.U. Leuven] (https://web.archive.org/web/20160306104007/http://research.microsoft.com/en-us/projects/cryptanalysis/aesbc.pdf).
+|  |  |
+| [2](references#2) | [ElGamal, Taher. "A Public Key Cryptosystem and a Signature Scheme Based on Discrete Logarithms.” IEEE Transactions of Information Theory, July 1985,] (https://caislab.kaist.ac.kr/lecture/2010/spring/cs548/basic/B02.pdf).
+| |   |
+| [3](references#3) | [ "IBM Knowledge Center" ,] (www.ibm.com/support/knowledgecenter/SSLTBW_2.1.0/com.ibm.zos.v2r1.csfb400/apint.htm.). 
+| |  |
+[4](references#4) | [ Prabhakar, Arati. "DIGITAL SIGNATURE STANDARD (DSS).” FIPS 186 - (DSS), Digital Signature Standard, 19 May 1994,] (web.archive.org/web/20131213131144/www.itl.nist.gov/fipspubs/fip186.htm.
+).
+| |  |
+[5](references#5) | [ Ireland, David. "RSA Algorithm" DI Management ,] (www.di-mgt.com.au/rsa_alg.html).
+| |  |
+[6](references#6) | [ Rivest, Ronald L. "The RC5 Encryption Algorithm." MIT Laboratory for Computer Science, 20 Mar. 1997. ,] (http://people.csail.mit.edu/rivest/Rivest-rc5rev.pdf).
+| |  | 
+[6](references#6) | [ Rivest, Ronald, et al. "The RC6 Block Cipher." RSA Laboratories, 20 Aug. 1998,] (web.archive.org/web/20160306104007/research.microsoft.com/en-us/projects/cryptanalysis/aesbc.pdf).
