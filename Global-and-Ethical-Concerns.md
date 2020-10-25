@@ -7,7 +7,7 @@
 
 * Sources - These two sources discuss the potential impact of quantum computing on a political level. They discuss the possibility of governments to abuse quantum computing to gain unfettered access to sensitive information of  enterprises or even individuals that utilize encryption methods that are unable to combat Quantum computing schemes. Also they discuss the potential for political elections to be impacted by this leap forward in computational power.
 
-- Majot, Andy, and Roman Yampolskiy. “Global Catastrophic Risk and Security Implications of Quantum Computers.” Futures, Pergamon, 13 Apr. 2015, www.sciencedirect.com/science/article/pii/S0016328715000294?casa_token=9fsKQgP2kpcAAAAA%3A61sYF1wyIFR3CDF8Z2Uk9SuAhYv5ltkFUwA-oU7G7YVuY9HqKkYITKQ4exhBU2xh1JEMod8p6TM
+>  Majot, Andy, and Roman Yampolskiy. “Global Catastrophic Risk and Security Implications of Quantum Computers.” Futures, Pergamon, 13 Apr. 2015, www.sciencedirect.com/science/article/pii/S0016328715000294?casa_token=9fsKQgP2kpcAAAAA%3A61sYF1wyIFR3CDF8Z2Uk9SuAhYv5ltkFUwA-oU7G7YVuY9HqKkYITKQ4exhBU2xh1JEMod8p6TM
 
-- Seifu, Hilina. “The Science In Society Review.” The Triple Helix, 2020, https://thetriplehelix.students.jh.edu/files/tth_s20_final.pdf#page=22
+>  Seifu, Hilina. “The Science In Society Review.” The Triple Helix, 2020, https://thetriplehelix.students.jh.edu/files/tth_s20_final.pdf#page=22
 
