@@ -1,8 +1,6 @@
 Quantum computers base it’s calculations around the probability of an object's state before it is actually measured.
 
-Classical computing systems relied on basing on an object's physical state, which is usually binary, based on 1s or 0s. There's are called bits
-
-However in quantum computing calculations are based on the quantum state of an object in order to produce what is known as a qubit. Essentially a qubit is an undefined property of an object before it has actually been detected
+Classical computing systems relied on basing on an object's physical state, which is usually binary, based on 1s or 0s. These are called bits, However in quantum computing calculations are based on the quantum state of an object in order to produce what is known as a qubit. Essentially a qubit is an undefined property of an object before it has actually been detected
 
 Qubits are incredibly valuable since its superposition state allows for many calculations to be conducted simultaneously, which magnifies the potential computer power of these systems. For example 50 qubits can equate to around 10 quadrillion “classical” bits and become capable of calculating problems that classical computers could never achieve.
 
