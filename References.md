@@ -15,3 +15,13 @@
 [6](references#6) | [ Rivest, Ronald L. "The RC5 Encryption Algorithm." MIT Laboratory for Computer Science, 20 Mar. 1997. ,] (http://people.csail.mit.edu/rivest/Rivest-rc5rev.pdf).
 | |
 [7](references#7) | [ Rivest, Ronald, et al. "The RC6 Block Cipher." RSA Laboratories, 20 Aug. 1998,] (web.archive.org/web/20160306104007/research.microsoft.com/en-us/projects/cryptanalysis/aesbc.pdf).
+| |
+[8](references#8) | [ Lichfield, Gideon. “Inside the Race to Build the Best Quantum Computer on Earth.” MIT Technology Review, MIT Technology Review, 2 Apr. 2020,] (www.technologyreview.com/2020/02/26/916744/quantum-computer-race-ibm-google/.)
+| |
+[9](references#9) | [ Pakin, Scott. “The Problem with Quantum Computers.” Scientific American Blog Network, Scientific American, 10 June 2019,] (blogs.scientificamerican.com/observations/the-problem-with-quantum-computers/.)
+| | 
+[10](references#10) | [ Staff, ScienceAlert. “How Do Quantum Computers Work?” ScienceAlert, ] (www.sciencealert.com/quantum-computers)
+| | 
+[11](references#11) | [ Verslsuis, Richard. “Here's a Blueprint for a Practical Quantum Computer.” IEEE Spectrum: Technology, Engineering, and Science News, 24 Mar. 2020, 15:00 GMT,] (spectrum.ieee.org/computing/hardware/heres-a-blueprint-for-a-practical-quantum-computer.)
+| | 
+[12](references#12) | [ Zurek, Wojciech H. “Decoherence and the Transition from Quantum to Classical -- Revisted.” Los Alamos Science, 2002. ] (https://arxiv.org/ftp/quant-ph/papers/0306/0306072.pdf) 
