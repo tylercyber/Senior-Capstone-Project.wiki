@@ -1,4 +1,4 @@
-# An Analysis of Quantum Computing 
+ An Analysis of Quantum Computing 
 
 The process of quantum computing is a relatively new concept in digital data processing. Quantum computing processes digital data through the use of quantum mechanics, unlike classical computing systems. In order to properly understand the computational power of quantum computing devices it is necessary to first understand how they function. Alongside this it is equally important to understand quantum mechanic terms and concepts as it relates to quantum computers. 
 
