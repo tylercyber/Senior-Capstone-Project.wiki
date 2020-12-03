@@ -30,6 +30,4 @@
 | |
 [14](references#14) | [ Montanaro, Ashley. “The Past Present and Future History of Quantum Computing.” University of Bristol, 25 Nov. 2015. ] (https://people.maths.bris.ac.uk/~csxam/teaching/history.pdf)
 | | 
-[15](references#15) | [ Smith, Chris. “Cracking the Enigma Code: How Turing's Bombe Turned the Tide of WWII.” BT.com, ] ( 
-http://home.bt.com/tech-gadgets/cracking-the-enigma-code-how-turings-bombe-turned-the-tide-of-wwii-11363990654704
-)
+[15](references#15) | [ Smith, Chris. “Cracking the Enigma Code: How Turing's Bombe Turned the Tide of WWII.” BT.com, ] ( http://home.bt.com/tech-gadgets/cracking-the-enigma-code-how-turings-bombe-turned-the-tide-of-wwii-11363990654704 )
