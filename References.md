@@ -25,3 +25,9 @@
 [11](references#11) | [ Verslsuis, Richard. “Here's a Blueprint for a Practical Quantum Computer.” IEEE Spectrum: Technology, Engineering, and Science News, 24 Mar. 2020, 15:00 GMT,] (spectrum.ieee.org/computing/hardware/heres-a-blueprint-for-a-practical-quantum-computer.)
 | | 
 [12](references#12) | [ Zurek, Wojciech H. “Decoherence and the Transition from Quantum to Classical -- Revisted.” Los Alamos Science, 2002. ] (https://arxiv.org/ftp/quant-ph/papers/0306/0306072.pdf) 
+| | 
+[13](references#13) | [ “A Brief History of Encryption.” History of Encryption (Cryptography Timeline), 18 Apr. 2016, ] (www.thalesgroup.com/en/markets/digital-identity-and-security/magazine/brief-history-encryption.)
+| |
+[14](references#14) | [ Montanaro, Ashley. “The Past Present and Future History of Quantum Computing.” University of Bristol, 25 Nov. 2015. ] (https://people.maths.bris.ac.uk/~csxam/teaching/history.pdf)
+| | 
+[15](references#15) | [ Smith, Chris. “Cracking the Enigma Code: How Turing's Bombe Turned the Tide of WWII.” BT.com, ] (home.bt.com/tech-gadgets/cracking-the-enigma-code-how-turings-bombe-turned-the-tide-of-wwii-11363990654704.)
