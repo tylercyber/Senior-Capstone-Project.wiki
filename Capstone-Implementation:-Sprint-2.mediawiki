@@ -1,0 +1,2 @@
+For Sprint 2 my end goal is to create a section of my paper dedicated to cyber strategies that enterprises and organizations can use to defend themselves against potential quantum based cyber attacks. This will require apply what I have learned in my previous research and develop defense guides from them. In addition I should research more into the subject of quantum computing as a means of defense and analyze how effective it can be. 
+
