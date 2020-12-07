@@ -1,1 +1,1 @@
-Sprint 4
+This final Sprint is going to be used for me to inquire about the possibilities of publishing my research paper once it is edited further and refined. Specifically I will need to talk to Professor Duane about the publishing possibility. A cost analysis might be needed for this section, which will be determined later.
