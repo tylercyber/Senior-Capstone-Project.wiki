@@ -1,1 +1,1 @@
-Sprint 3
+The goal for this sprint is largely dedicated to wrapping up my research findings and combining the individual sections of my capstone project and combining them into one document. During this sprint I also plan to go over my paper and edit it thoroughly so I can proceed to my plan in Sprint 4. 
