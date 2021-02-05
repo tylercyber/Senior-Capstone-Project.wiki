@@ -1,1 +1,10 @@
 For the first sprint of the semester my main goal is to analyze the efficiency of quantum computing to break the various digital encryption algorithms I discussed earlier in the capstone process. This will require me to do some more research in to examples of quantum computers breaking existing encryption methods. In addition I want to discuss digital encryption algorithms that are known to be quantum resistant. This sprint will also require a initial kick off meeting, progress reports per week , a reflection and a demonstration at the end. 
+
+Objectives:
+
+
+To analyze/Research the ability of a quantum computer to break the various digital encryption algorithms mentioned in the earlier portions of my paper
+
+Be sure to discuss quantum resistant algorithms within this portion (This will also be discussed in the last portion of the paper aswell)
+
+Compile these findings into an analysis piece by the end of the Sprint
