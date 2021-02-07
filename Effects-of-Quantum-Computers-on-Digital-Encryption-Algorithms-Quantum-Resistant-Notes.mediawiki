@@ -1,7 +1,8 @@
 * Quantum resistant cryptography concerns cryptographic algorithms which are believed by research to be deemed relatively secure against a possible attack by a quantum computer. 
 
 * However the majority of public key algorithms can be efficiently broken by a strong enough quantum computer. 
-The main issue when it comes to the current digital encryption algorithms is that their security infrastructure is based on three mathematical problems.
+
+* The main issue when it comes to the current digital encryption algorithms is that their security infrastructure is based on three mathematical problems.
 
 * The Integer factorization problem, Discrete Logarithm Problem or the Elliptic curve discrete logarithm problem. 
 
