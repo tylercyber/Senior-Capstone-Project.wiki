@@ -1,0 +1,24 @@
+* Quantum resistant cryptography concerns cryptographic algorithms which are believed by research to be deemed relatively secure against a possible attack by a quantum computer. 
+
+* However the majority of public key algorithms can be efficiently broken by a strong enough quantum computer. 
+The main issue when it comes to the current digital encryption algorithms is that their security infrastructure is based on three mathematical problems.
+
+* The Integer factorization problem, Discrete Logarithm Problem or the Elliptic curve discrete logarithm problem. 
+
+* Integer factorization is the decomposition of a composite number into a product of smaller integers. However if these factors are further restricted to prime numbers the process is then called Prime Factorization
+
+* When the numbers of integer factorization are large enough there is no efficient non quantum integer factorization algorithm known currently. The researchers Fabrice Boudot Pierrick Gaudry Aurore Guillevic Nadia Heninger Emmaneul Thome and Paul Zimmerman managed to factor a 240 digit number RSA 240 by using 900 core years of computing power. 
+
+* Discrete Logarithms are easily computable in certain cases however there is no efficient method known for computing in general. 
+
+* Elliptic curve cryptography is an approach to public key cryptography based on the algebraic structure of elliptic curves over finite fields. 
+
+* It should be noted that publicly known quantum computers still lack the processing power required to break any real cryptographic algorithm, which is why many cryptographers are being prompted to create new algorithms that are quantum resistant 
+
+* Most current symmetric cryptographic algorithms and hash functions are considered to be secure against quantum based computer attacks. (Grovers quantum algorithm is able to speed up attacks against symmetric ciphers, but doubling the key size can effectively stop these kinds of attacks)
+
+* For the most part post quantum symmetric cryptography does not need to differ to much from current symmetric cryptography. 128 bits of security in a symmetric key based encryption algorithm one can utilize a secure key size of 256 bits. The best quantum attack against “generic” key systems is an application of Grovers quantum algorithm. 
+
+* Symmetric Keys are quantum resistant provided that one utilizes a sufficiently large key size, cryptographic algorithms such as AES are already deemed resistant to quantum computer attacks. Researchers are sometimes recommending an expanded use of kerberos like symmetric key management as an efficient and effective way to get post quantum cryptography. 
+
+
