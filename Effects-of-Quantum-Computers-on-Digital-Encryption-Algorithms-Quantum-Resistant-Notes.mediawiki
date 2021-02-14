@@ -22,4 +22,19 @@
 
 * Symmetric Keys are quantum resistant provided that one utilizes a sufficiently large key size, cryptographic algorithms such as AES are already deemed resistant to quantum computer attacks. Researchers are sometimes recommending an expanded use of kerberos like symmetric key management as an efficient and effective way to get post quantum cryptography. 
 
+*Large enough quantum computers could break popular public key cryptography systems such as RSA or Diffie Hellman, but this does by now mean that encryption is coming to an end.
+
+*It appears that asymmetric cryptography algorithms will be more inquisition than public key encryption methods or symmetric cryptography. Since most of these systems rely on the intractability of integer factorization and discrete log problems, these are only difficult for a classical computing system to solve. However it would be incredibly easy for a quantum computer to do so. 
+
+*The security of encryption solely depends on the length of the key and the cryptosystem in particular. Shoes algorithm which is utilized in quantum systems will be able to crack a majority of PKC systems, and grovers algorithm will reduce the security of symmetric cryptography systems like AES, however it symmetric systems will not be fully compromised. This is because if symmetric keys are updated and increased to a certain number it can effectively stop a quantum computer from cracking the encryption.
+
+*This will stop quantum computers at present, however this is only for current quantum systems. After years of quantum 
+
+*AES 128 and 2048 both provide enough bits of security to deter most publicly known quantum computer attacks, again it should be stated that this is for only PUBLICLY known systems. Nothing can be said for systems that are being developed privately with increased qubits 
+
+*Even if one were to increase the key length of RSA based systems, it would have little effect on deterring quantum based attacks. The only way RSA could be effectively secured is if the key length was raised to 2048, which would take a computer with 20 million qubits 8 hours, but of course there is no such quantum computer that can effectively maintain the quantum state of 20 million qubits. 
+
+*DES encryption can already be broken within a matter of mere hours
+
+*The main weakness of any symmetric system is that the sender in order for the system to work, has to get the key to the receiver. If the key were intercepted in transmissions, renders the system null and void. 
 
