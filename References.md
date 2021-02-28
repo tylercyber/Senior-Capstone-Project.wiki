@@ -31,3 +31,11 @@
 [14](references#14) | [ Montanaro, Ashley. “The Past Present and Future History of Quantum Computing.” University of Bristol, 25 Nov. 2015. ] (https://people.maths.bris.ac.uk/~csxam/teaching/history.pdf)
 | | 
 [15](references#15) | [ Smith, Chris. “Cracking the Enigma Code: How Turing's Bombe Turned the Tide of WWII.” BT.com, ] ( http://home.bt.com/tech-gadgets/cracking-the-enigma-code-how-turings-bombe-turned-the-tide-of-wwii-11363990654704 )
+||
+[16](references#16) | [ Garisto, Dan. “Quantum Computers Won't Break Encryption Just Yet.” Protocol, Protocol - The People, Power and Politics of Tech, 4 May 2020, ] ( www.protocol.com/manuals/quantum-computing/quantum-computers-wont-break-encryption-yet )
+|| 
+[17](references#17) | [ Martin, Karen. “Waiting for Quantum Computing: Why Encryption Has Nothing to Worry About.” TechBeacon, TechBeacon, 22 Jan. 2019, ] ( techbeacon.com/security/waiting-quantum-computing-why-encryption-has-nothing-worry-about ) 
+|| 
+[18](references#18) | [ Mavroeidis, Vasileios, et al. “The Impact of Quantum Computing on Present Cryptography.” Department of Informatics University of Olso Norway, 31 Mar. 2018. ]
+||
+[19](references#19) | [ Wood, Lamont. “The Clock Is Ticking for Encryption.” Computerworld, Computerworld, 21 Mar. 2011, ] ( www.computerworld.com/article/2550008/the-clock-is-ticking-for-encryption.html. )
