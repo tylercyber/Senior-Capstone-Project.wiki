@@ -3,5 +3,7 @@ For Sprint 2 my end goal is to create a section of my paper dedicated to cyber s
 Objectives:
 
 - Research examples of quantum resistant algorithms and quantum resistant cryptographic schemes/models
+
 - Create a comprehensive defense strategy guide for enterprises and organizations to use to help secure themselves for the future
+
 - Present my findings to the class, ensure that the presentation can be done within ten minutes. Catch everyone up to speed on my progress overall on the capstone.
