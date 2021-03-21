@@ -39,3 +39,12 @@
 [18](references#18) | [ Mavroeidis, Vasileios, et al. “The Impact of Quantum Computing on Present Cryptography.” Department of Informatics University of Olso Norway, 31 Mar. 2018. ]
 ||
 [19](references#19) | [ Wood, Lamont. “The Clock Is Ticking for Encryption.” Computerworld, Computerworld, 21 Mar. 2011, ] ( www.computerworld.com/article/2550008/the-clock-is-ticking-for-encryption.html. )
+|| 
+[20](references#20) [ Augot, Daniel, et al. “Post-Quantum Cryptography for Long-Term Security.” Technische Universiteit Eindhoven, 7 Sept. 2015.] ( http://pqcrypto.eu.org/docs/initial-recommendations.pdf )
+||
+[21](references#21) [ Feo, Luca De, et al. “Towards Quantum-Resistant Cryptosystems from Supersingular Elliptic Curve Isogenies.” Universite De Versailles. ] ( http://pqcrypto.eu.org/docs/initial-recommendations.pdf )
+||
+[22](references#22) [ Ducas, Leo, et al. “Lattice Signatures and Bimodal Gaussians.” Unvisersite De Versailles, Univsersite Waterloo. ] (  https://eprint.iacr.org/2013/383.pdf )
+|| 
+[23](references#23) [ Ding J., Schmidt D. (2005) Rainbow, a New Multivariable Polynomial Signature Scheme. In: Ioannidis J., Keromytis A., Yung M. (eds) Applied Cryptography and Network Security. ACNS 2005. Lecture Notes in Computer Science, vol 3531. Springer, Berlin, Heidelberg. https://doi.org/10.1007/11496137_12 ] 
+||
