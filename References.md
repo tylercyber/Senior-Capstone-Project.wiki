@@ -47,4 +47,4 @@
 [22](references#22) [ Ducas, Leo, et al. “Lattice Signatures and Bimodal Gaussians.” Unvisersite De Versailles, Univsersite Waterloo. ] (  https://eprint.iacr.org/2013/383.pdf )
 || 
 [23](references#23) [ Ding J., Schmidt D. (2005) Rainbow, a New Multivariable Polynomial Signature Scheme. In: Ioannidis J., Keromytis A., Yung M. (eds) Applied Cryptography and Network Security. ACNS 2005. Lecture Notes in Computer Science, vol 3531. Springer, Berlin, Heidelberg. https://doi.org/10.1007/11496137_12 ] 
-||
+
