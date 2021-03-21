@@ -1,0 +1,15 @@
+Most current symmetric cryptographic algorithms are considered to be relatively secure against attacks by quantum computers
+There are already some post quantum cryptography elements which are being researched, there are currently six different approaches
+Lattice-based cryptography, Multivariate cryptography, Hash-based cryptography, code-based cryptography, Supersingular elliptic curve isogeny cryptography, Symmetric key quantum resistance
+
+Lattice-based cryptography includes systems that incorporate learning with errors, ring learning with errors and ring learning with errors key exchange. Some of these schemes have been under development and studied for years without anyone finding a successful way to launch an attack
+
+Multivariate cryptography: these systems use a scheme which is based on the difficulty of solving systems of multivariate equations. Various attempts to build these secure multivariate equation encryption schemes have in the past failed, however it can still provide the basis for a quantum secure digital signature which will overall be crucial in a post quantum cryptography world. 
+
+Hash based cryptography: includes systems such as lamport signatures and newer systems such as XMSS and SPHINCS schemes. Hash based digital signatures were invented in the 1970s and have been studied since. Provides and interesting alternative to number-theoretic digital signatures like RSA and DSA schemes.
+
+Code-based cryptography: is based around cryptographic systems which rely on error correcting codes, such as McEliece and Niederreiter encryption algorithms. The original McElience signature using random Goppa codes has withstood scrutiny for nearly 30 years. There are many variants of this scheme which also seek to introduce more structure into the code used in order to reduce the size of cryptographic keys, which have been shown to be quite insecure.
+
+Supersingular elliptic curve isogeny cryptography: This system relies on the properties of supersingular elliptic curves and supersingular isogeny graphs to create a viable replacement for the Diffie-Hellman system that has forward secrecy. This system uses the mathematics of supersingular elliptic curves to create a Diffie-Hellman like key exchange that can serve as a straightforward quantum computing resistant replacement for both the Diffie-Hellman and elliptic curve diffie-hellman key exchange methods that are widely utilized today in cryptography. 
+
+Symmetric key quantum resistance: Can be achieved when one utilizes a sufficiently large key size, in symmetric systems such as AES and SNOW 3G are already deemed to be resistant to attacks prompted by a quantum based system. Also key management systems and protocols that use symmetric key cryptography instead of public key cryptography like Kerberos are also inherently secure against an attack made by a quantum computer. Therefore it is recommended that enterprises and organizations
