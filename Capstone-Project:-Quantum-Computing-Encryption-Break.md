@@ -24,6 +24,21 @@ Individual sections :
 
 [[ Security Recommendations for a Quantum Age ]]
 
+Presentation Demos: 
+
+https://champlain.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=039c0f6e-3b15-4009-a9e2-ac58014fcaa3
+
+https://champlain.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=aa05a3d1-76db-4605-b6c2-ac8f0141d57f
+
+https://champlain.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=2ab4c8e9-42ae-4388-8125-ad15012876a5
+
+https://drive.google.com/file/d/1rvxVx3LWzgky81pUH7UtmsrbVxI0nQ0G/view?usp=sharing
+
+https://champlain.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=4d5a934f-2d26-4a35-a2d4-acf20146a2bd
+
+https://champlain.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=2ab4c8e9-42ae-4388-8125-ad15012876a5
+
+
 
 
 
